@@ -30,54 +30,21 @@ São Paulo, Brazil · Building products, runtimes and agent infrastructure
 
 ## Flagship — Lisa
 
-<table>
-  <tr>
-    <td width="48%" valign="top">
-      <a href="https://assistentelisa.online/">
-        <img src="https://assistentelisa.online/og-lisa.png" alt="Lisa by SNE Labs" width="100%">
-      </a>
-    </td>
-    <td width="52%" valign="top">
-      <h2>Lisa by SNE Labs</h2>
-      <p><code>ACTIVE — PUBLIC PRODUCT</code></p>
-      <p><strong>Work with her, from conversation to result.</strong></p>
-      <p>Lisa is an AI work product designed to keep context, decisions, files and outcomes inside work that continues beyond a single chat.</p>
-      <p><strong>Current product surface</strong></p>
-      <ul>
-        <li>Conversation connected to real work</li>
-        <li>Durable Works, Memory and Account continuity</li>
-        <li>Calendar, booking, finance, taskboard and search surfaces</li>
-        <li>Observable execution instead of hidden model activity</li>
-        <li>Lisa Business for company workflows</li>
-      </ul>
-      <p>
-        <a href="https://assistentelisa.online/">Product</a> ·
-        <a href="https://app.assistentelisa.online/">Open Lisa</a> ·
-        <a href="https://app.assistentelisa.online/business">Lisa Business</a>
-      </p>
-    </td>
-  </tr>
-</table>
+<a href="https://app.assistentelisa.online/">
+  <img src="./assets/lisa-app-preview.png.png" alt="Lisa by SNE Labs — Trabalhe com uma IA que continua com você" width="100%">
+</a>
 
-![Lisa status](https://img.shields.io/badge/status-active_public_product-16a34a)
-![Lisa surface](https://img.shields.io/badge/product-web_application-111827)
-![Lisa publisher](https://img.shields.io/badge/publisher-SNE_Labs-374151)
+<div align="center">
 
-### Product model
+### Lisa by SNE Labs
 
-```text
-Lisa
-  → Work
-    → Conversation
-    → Context
-    → Decisions
-    → Files
-    → Results
-  → continuity through Works / Memory / Account
-  → Lisa Business when Lisa works for a company
-```
+**AI that works with you from conversation to result.**
 
-The browser does not call the model provider directly. Lisa App talks to a first-party Lisa Runtime through its own web-chat API and secure session boundary. The product and runtime repositories are private while Lisa is under active development; the public product is live at `app.assistentelisa.online`.
+Lisa keeps context, decisions, files, memory and outcomes together in work that continues beyond a single conversation.
+
+[Meet Lisa](https://assistentelisa.online/) · [Open Lisa](https://app.assistentelisa.online/) · [Lisa Business](https://app.assistentelisa.online/business)
+
+</div>
 
 ## What I am building around it
 
