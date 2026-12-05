@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/builder-profile-dark-scale60-c398dce4.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/builder-profile-light-scale60-c9bb9879.svg">
-  <img alt="Renan Melo — computational systems, AI research, agentic systems and computational infrastructure" src="./assets/builder-profile-dark-scale60-c398dce4.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/builder-profile-dark-atmosphere-v1.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/builder-profile-light-atmosphere-v1.svg">
+  <img alt="Renan Melo — Computing for real problems. Research, systems and field." src="./assets/builder-profile-dark-atmosphere-v1.svg" width="100%">
 </picture>
 
 <div align="center">
@@ -72,9 +72,9 @@ A product and engineering initiative focused on bringing AI, tools, artifacts an
 ## System philosophy
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/builder-philosophy-dark-scale60-1190c7cf.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/builder-philosophy-light-scale60-e780c2b8.svg">
-  <img alt="From problem to research, system, execution and evidence, with continuous knowledge accumulation" src="./assets/builder-philosophy-dark-scale60-1190c7cf.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/builder-philosophy-dark-atmosphere-v1.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/builder-philosophy-light-atmosphere-v1.svg">
+  <img alt="The SNE Labs method: research, systems, field and evidence. Evidence returns to research." src="./assets/builder-philosophy-dark-atmosphere-v1.svg" width="100%">
 </picture>
 
 ## Public evidence
