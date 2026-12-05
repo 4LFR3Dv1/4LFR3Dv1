@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-banner-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-banner-light.png">
-  <img alt="Renan Melo — product and systems engineering across agentic software, runtimes and verifiable infrastructure" src="./assets/profile-banner-dark.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rm01-profile-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/rm01-profile-light.svg">
+  <img alt="Renan Melo — computational systems, AI research, agentic systems and computational infrastructure" src="./assets/rm01-profile-dark.svg" width="100%">
 </picture>
 
 <div align="center">
@@ -72,9 +72,9 @@ A product and engineering initiative focused on bringing AI, tools, artifacts an
 ## System philosophy
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/system-philosophy-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/system-philosophy-light.png">
-  <img alt="Explicit contracts lead to authoritative state, observable execution, deterministic validation and operational evidence" src="./assets/system-philosophy-dark.png" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/rm01-philosophy-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/rm01-philosophy-light.svg">
+  <img alt="From problem to research, system, execution and evidence, with continuous knowledge accumulation" src="./assets/rm01-philosophy-dark.svg" width="100%">
 </picture>
 
 ## Public evidence

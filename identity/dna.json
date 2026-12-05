@@ -1,0 +1,50 @@
+{
+  "schema": "rm.computational-identity/1",
+  "id": "RM-01",
+  "name": "Causal Fold",
+  "seed": 1380790321,
+  "topology": {
+    "p": 2,
+    "q": 3,
+    "majorRadius": 1,
+    "minorRadius": 0.43,
+    "bandWidth": 0.31,
+    "twist": 1,
+    "filaments": 31,
+    "steps": 288
+  },
+  "geometry": {
+    "asymmetry": 0.075,
+    "axialWave": 0.1,
+    "phase": 0.78,
+    "tilt": 0.74,
+    "yaw": 0.57
+  },
+  "motion": {
+    "periodSeconds": 12,
+    "rotationDegrees": 3,
+    "flowCycles": 1
+  },
+  "pigment": {
+    "dark": {
+      "canvas": "#080C11",
+      "surface": "#101923",
+      "ink": "#F1F5F9",
+      "muted": "#A0B3C4",
+      "shadow": "#283F52",
+      "metal": "#769AB7",
+      "light": "#E0F3FF",
+      "line": "#2A3D4C"
+    },
+    "light": {
+      "canvas": "#F4F7F9",
+      "surface": "#E5EDF2",
+      "ink": "#172733",
+      "muted": "#455E70",
+      "shadow": "#A4B7C4",
+      "metal": "#537A96",
+      "light": "#254B68",
+      "line": "#C5D3DD"
+    }
+  }
+}
