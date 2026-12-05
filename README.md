@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/builder-profile-dark-atmosphere-v1.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/builder-profile-light-atmosphere-v1.svg">
-  <img alt="Renan Melo — Computing for real problems. Research, systems and field." src="./assets/builder-profile-dark-atmosphere-v1.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/builder-profile-dark-carmine-light-v3.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/builder-profile-light-carmine-light-v3.svg">
+  <img alt="Renan Melo — Computing for real problems. Research, systems and field." src="./assets/builder-profile-dark-carmine-light-v3.svg" width="100%">
 </picture>
 
 <div align="center">
@@ -72,9 +72,9 @@ A product and engineering initiative focused on bringing AI, tools, artifacts an
 ## System philosophy
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/builder-philosophy-dark-atmosphere-v1.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/builder-philosophy-light-atmosphere-v1.svg">
-  <img alt="The SNE Labs method: research, systems, field and evidence. Evidence returns to research." src="./assets/builder-philosophy-dark-atmosphere-v1.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/builder-philosophy-dark-carmine-light-v3.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/builder-philosophy-light-carmine-light-v3.svg">
+  <img alt="The SNE Labs method: research, systems, field and evidence. Evidence returns to research." src="./assets/builder-philosophy-dark-carmine-light-v3.svg" width="100%">
 </picture>
 
 ## Public evidence
