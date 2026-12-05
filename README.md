@@ -32,11 +32,7 @@ São Paulo, Brazil · Applied computing, intelligent systems and execution infra
 ## Current focus — Creact
 
 <a href="https://www.creact.app/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/creact-focus-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/creact-focus-light.svg">
-    <img src="./assets/creact-focus-dark.svg" alt="Creact — Intelligence applied to work. Products, agents and software engineering." width="100%">
-  </picture>
+  <img src="https://www.creact.app/brand/creact-og-7bca5df4118bf3d881e5e038d5adb52a7157bd94.png" alt="Creact by SNE Labs — official Open Graph image" width="100%">
 </a>
 
 <div align="center">
