@@ -45,6 +45,18 @@ The research asks whether a pretrained model can acquire additional neural capac
 
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25111770-374151?style=flat-square)](https://doi.org/10.5281/zenodo.25111770) · [Preprint — 12 December 2026](https://doi.org/10.5281/zenodo.25111770) · [Research ledger & lineage](https://4lfredv3-cell-research-ledger.static.hf.space/#lineage)
 
+### Cell Genesis — motion overview
+
+<div align="center">
+
+<a href="https://huggingface.co/4lFREDv3/cell-genesis-halo#cell-genesis">
+  <img src="./assets/cell-genesis-motion.svg" alt="Watch Cell Genesis — a 72-second overview of hereditary neural growth" width="100%">
+</a>
+
+[Watch the film](https://huggingface.co/4lFREDv3/cell-genesis-halo#cell-genesis) · [Open MP4 (72 seconds)](https://huggingface.co/4lFREDv3/cell-genesis-halo/resolve/main/media/cell-motion-v2.mp4)
+
+</div>
+
 ### Halo — post-training submissions
 
 <table>
