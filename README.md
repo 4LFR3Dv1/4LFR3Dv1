@@ -8,12 +8,14 @@
 
 # Renan Melo
 
-### Product & Systems Engineer · SNE Labs
+### Independent AI Researcher · Product & Systems Engineer · SNE Labs
 
-I build computational systems that turn intelligence into real work —<br>
-with durable state, explicit authority, observable execution and verifiable outcomes.
+I investigate how neural models can grow and specialize while preserving their capabilities,<br>
+and build computational systems that turn intelligence into real work.
 
-**Currently building Creact and the engineering infrastructure behind agentic software.**
+**Current work: Cell — hereditary neural growth · Creact — intelligent work environments.**
+
+[Cell preprint (DOI)](https://doi.org/10.5281/zenodo.25111770) · [Research ledger](https://4lfredv3-cell-research-ledger.static.hf.space/#lineage) · [Hugging Face](https://huggingface.co/4lFREDv3)
 
 <br>
 
@@ -25,9 +27,46 @@ with durable state, explicit authority, observable execution and verifiable outc
 
 <br><br>
 
-São Paulo, Brazil · Applied computing, intelligent systems and execution infrastructure
+São Paulo, Brazil · Neural architectures, applied AI and execution infrastructure
 
 </div>
+
+## Research — Cell
+
+> Models usually grow by replacement. Cell grows by inheritance.
+
+**Cell** is an independent research program on function-preserving expert growth in pretrained sparse language models, developed since September 2026 at SNE Labs.
+
+The research asks whether a pretrained model can acquire additional neural capacity through expert inheritance, preserve its initial computation, and then learn through its descendants. A further hypothesis is that the inherited capacity can be recruited differently as reasoning effort increases.
+
+### Publication
+
+**Melo, R. (2026). _Cell: Function-Preserving Expert Growth in a Pretrained Sparse Language Model_ (v1). Zenodo.**
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25111770-374151?style=flat-square)](https://doi.org/10.5281/zenodo.25111770) · [Preprint — 12 December 2026](https://doi.org/10.5281/zenodo.25111770) · [Research ledger & lineage](https://4lfredv3-cell-research-ledger.static.hf.space/#lineage)
+
+### Halo — post-training submissions
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://huggingface.co/4lFREDv3/cell-genesis-halo">Cell Genesis</a></h3>
+      <p><code>QWEN4-35B-A3B · HUGGING FACE POST-TRAINING</code></p>
+      <p>Architectural experiment introducing eight inherited experts. The reported initial preservation test recorded 926 descendant activations, no displaced expert families, and identical generated responses in all 12 test cases.</p>
+      <p><a href="https://huggingface.co/4lFREDv3/cell-genesis-halo">Model card &amp; artifacts</a> · <a href="https://doi.org/10.5281/zenodo.25111770">Preprint</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://huggingface.co/4lFREDv3/sne-moderator-e01-halo">SNE Moderator E01</a></h3>
+      <p><code>GPT-OSS-20B · GPT-OSS POST-TRAINING</code></p>
+      <p>Evidence-grounded software judgment through supervised post-training. The reported joint verdict-and-evidence evaluation improved from 1/8 to 6/8 cases, with the same aggregate result across three repetitions.</p>
+      <p><a href="https://huggingface.co/4lFREDv3/sne-moderator-e01-halo">Model card &amp; artifacts</a></p>
+    </td>
+  </tr>
+</table>
+
+These are two complementary experiments in the research program, built on different pretrained model lineages. The Moderator is not a parameter-level descendant of the Qwen-based Cell checkpoint.
+
+**Research boundary.** The Cell preservation results apply to the tested initialization and inputs, not to every possible input or later trained checkpoint. The independent evaluation at disabled reasoning effort scored 14/18 for Cell versus 15/18 for its Qwen ancestor. Computational constraints prevented an equivalent independent evaluation at xHigh. The effect of reasoning effort on descendant expert recruitment remains an open experimental question. The preprint is not peer-reviewed.
 
 ## Current focus — Creact
 
@@ -64,7 +103,7 @@ A product and engineering initiative focused on bringing AI, tools, artifacts an
     </td>
     <td width="33%" valign="top">
       <h3>Applied AI research</h3>
-      <p>Specialized models, post-training, evaluation, cognitive architectures and evidence-grounded computation.</p>
+      <p>Function-preserving neural growth, sparse expert architectures, post-training, reasoning-time evaluation and evidence-grounded computation.</p>
     </td>
   </tr>
 </table>
@@ -175,7 +214,7 @@ Lisa explored AI work beyond a single conversation: persistent context, decision
     <td width="33%" valign="top"><h3>Evidence &amp; evaluation</h3><p>Deterministic validation, operational receipts, reproducible experiments and explicit uncertainty.</p></td>
   </tr>
   <tr>
-    <td width="33%" valign="top"><h3>Model research</h3><p>Specialization, data quality, post-training and comparative evaluation.</p></td>
+    <td width="33%" valign="top"><h3>Model research</h3><p>Hereditary expert growth, sparse neural architectures, post-training, routing analysis and comparative evaluation.</p></td>
     <td width="33%" valign="top"><h3>Distributed &amp; economic systems</h3><p>Real-time projections, recovery, bounded payments and governed transaction execution.</p></td>
     <td width="33%" valign="top"><h3>Production engineering</h3><p>Local compute, orchestration, continuous integration, test infrastructure and reliable delivery.</p></td>
   </tr>
@@ -197,7 +236,7 @@ Lisa explored AI work beyond a single conversation: persistent context, decision
 
 </div>
 
-**Research:** model evaluation, post-training and computational intelligence<br>
+**Research:** sparse neural architectures, function-preserving expert growth, reasoning-time evaluation and post-training<br>
 **Systems:** Rust, TypeScript, Python, Linux, Node.js and local runtimes<br>
 **Product:** React, Vite, Tailwind CSS, real-time and responsive interfaces<br>
 **Data:** PostgreSQL, SQLite, Redis, durable state and event-driven systems<br>
@@ -206,6 +245,7 @@ Lisa explored AI work beyond a single conversation: persistent context, decision
 ## Contact
 
 [Creact](https://www.creact.app/) ·
+[Hugging Face](https://huggingface.co/4lFREDv3) ·
 [SNE Labs](https://github.com/SNE-Labs/SNE-Labs) ·
 [Portfolio](https://renan.snelabs.space) ·
 [LinkedIn](https://linkedin.com/in/renan-melo-connexions) ·
