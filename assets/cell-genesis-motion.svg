@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 380" width="900" height="380" role="img" aria-labelledby="title desc">
+<title id="title">Cell Genesis — film overview</title><desc id="desc">Hereditary growth in a sparse language model. SNE Labs. 72-second motion overview.</desc>
+<defs><radialGradient id="bg" cx="48%" cy="0%" r="95%"><stop stop-color="#141a30"/><stop offset=".65" stop-color="#090b13"/><stop offset="1" stop-color="#11101c"/></radialGradient></defs>
+<rect width="900" height="380" rx="12" fill="url(#bg)"/>
+<rect x="1" y="1" width="898" height="378" rx="11" fill="none" stroke="#24283b"/>
+<g fill="#fff" opacity=".10"><circle cx="92" cy="71" r="1"/><circle cx="211" cy="48" r="1"/><circle cx="728" cy="92" r="1.2"/><circle cx="824" cy="46" r="1"/><circle cx="123" cy="269" r="1"/><circle cx="765" cy="302" r="1"/><circle cx="677" cy="338" r="1"/><circle cx="359" cy="78" r="1"/></g>
+<text x="450" y="62" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" letter-spacing="5" fill="#a0a5b8">SNE LABS / RESEARCH FILM</text>
+<text x="450" y="154" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="57" fill="#f7f6fa">Cell Genesis</text>
+<text x="450" y="195" text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-style="italic" font-size="23" fill="#b8b8ce">Hereditary growth in a sparse language model.</text>
+<g transform="translate(450 259)"><circle r="29" fill="#ffffff" fill-opacity=".05" stroke="#b5b5d5" stroke-width="1.3"/><path d="M-7 -12 L13 0 L-7 12 Z" fill="#edeafa"/></g>
+<text x="450" y="326" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" letter-spacing="3.5" fill="#a9a9bf">WATCH OVERVIEW · 72 SEC</text>
+</svg>
