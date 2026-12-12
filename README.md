@@ -21,7 +21,7 @@ and build computational systems that turn intelligence into real work.
 
 <a href="https://www.creact.app/"><img alt="Creact — Explore the platform" src="https://img.shields.io/badge/Creact-Explore_the_platform-111827?style=for-the-badge"></a>
 <a href="https://github.com/SNE-Labs/creact-code-releases/releases"><img alt="Creact Code — Windows releases" src="https://img.shields.io/badge/Creact_Code-Windows_releases-262626?style=for-the-badge"></a>
-<a href="https://github.com/SNE-Labs"><img alt="SNE Labs — Research and systems" src="https://img.shields.io/badge/SNE_Labs-Research_%26_systems-374151?style=for-the-badge&logo=github"></a>
+<a href="https://labs.creact.app/"><img alt="SNE Labs — Research and systems" src="https://img.shields.io/badge/SNE_Labs-Research_%26_systems-374151?style=for-the-badge"></a>
 <a href="https://renan.snelabs.space"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-Open-374151?style=for-the-badge"></a>
 <a href="https://linkedin.com/in/renan-melo-connexions"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"></a>
 
@@ -278,7 +278,8 @@ Deployment, sandboxed execution, continuous integration, deterministic qualifica
 
 [Creact](https://www.creact.app/) ·
 [Hugging Face](https://huggingface.co/4lFREDv3) ·
-[SNE Labs](https://github.com/SNE-Labs/SNE-Labs) ·
+[SNE Labs](https://labs.creact.app/) ·
+[SNE Labs on GitHub](https://github.com/SNE-Labs) ·
 [Portfolio](https://renan.snelabs.space) ·
 [LinkedIn](https://linkedin.com/in/renan-melo-connexions) ·
 [Email](mailto:byrenanmelo@gmail.com)
