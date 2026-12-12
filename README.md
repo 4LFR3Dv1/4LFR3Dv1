@@ -132,73 +132,70 @@ A product and engineering initiative focused on bringing AI, tools, artifacts an
 
 <table>
   <tr>
-    <td align="center" width="25%"><strong>● Software distribution</strong><br><a href="https://github.com/SNE-Labs/creact-code-releases/releases">Creact Code beta</a><br>Windows x64 packages</td>
-    <td align="center" width="25%"><strong>✓ Repository analysis</strong><br><a href="https://github.com/SNE-Labs/repo-truth">repo-truth</a><br>Deterministic work eligibility</td>
-    <td align="center" width="25%"><strong>✓ Governed execution</strong><br><a href="https://github.com/4LFR3Dv1/Foundry-Pay">Foundry Pay</a><br>Solana devnet evidence</td>
-    <td align="center" width="25%"><strong>✓ Applied engineering</strong><br><a href="https://github.com/4LFR3Dv1/qrdobr-hack-brasil-2026">QRdoBR</a><br>Runnable hackathon MVP</td>
+    <td align="center" width="25%"><strong>Research publication</strong><br><a href="https://doi.org/10.5281/zenodo.25111770">Cell preprint</a><br>DOI &amp; research method</td>
+    <td align="center" width="25%"><strong>Model artifacts</strong><br><a href="https://huggingface.co/4lFREDv3">Hugging Face</a><br>Checkpoints &amp; evaluation</td>
+    <td align="center" width="25%"><strong>Software distribution</strong><br><a href="https://github.com/SNE-Labs/creact-code-releases/releases">Creact Code</a><br>Windows x64 packages</td>
+    <td align="center" width="25%"><strong>Open engineering</strong><br><a href="https://github.com/SNE-Labs/repo-truth/tree/main/docs/evidence">repo-truth</a><br>Deterministic evidence</td>
   </tr>
 </table>
 
 ## Selected systems
 
+The public systems below illustrate different layers of computational engineering, from intelligent products to execution, authority and evidence.
+
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/SNE-Labs/creact-code-releases">Creact Code</a></h3>
-      <p><code>PUBLIC BETA — WINDOWS X64</code></p>
-      <p>Terminal-based coding experience that edits project files, presents diffs for review and connects work to Creact.</p>
-      <p><a href="https://github.com/SNE-Labs/creact-code-releases/releases">Releases</a> · <a href="https://github.com/SNE-Labs/creact-code-releases/releases/tag/v0.1.0-beta.2">Beta 2</a></p>
+      <p><code>AGENTIC DEVELOPMENT · PUBLIC BETA</code></p>
+      <p>A coding environment in the terminal that edits project files, presents diffs for human review and connects local work to Creact's web experience.</p>
+      <p><a href="https://github.com/SNE-Labs/creact-code-releases/releases">Windows releases</a> · <a href="https://www.creact.app/">Creact</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/SNE-Labs/repo-truth">repo-truth</a></h3>
-      <p><code>PUBLIC TOOLING</code></p>
-      <p>Deterministic repository analysis: distinguish open work from actionable work without an LLM.</p>
-      <p><a href="https://github.com/SNE-Labs/repo-truth">Repository</a> · <a href="https://github.com/SNE-Labs/repo-truth/tree/main/docs/evidence">Evidence</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/4LFR3Dv1/creactivity-agent-workflow">Creactivity Agent Workflow</a></h3>
-      <p><code>PUBLIC REFERENCE WORKFLOW</code></p>
-      <p>Local creative-production workflow connecting research, creative direction, deterministic video rendering and visual review.</p>
-      <p><a href="https://github.com/4LFR3Dv1/creactivity-agent-workflow">Repository &amp; walkthrough</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/4LFR3Dv1/qrdobr-hack-brasil-2026">QRdoBR</a></h3>
-      <p><code>HACK BRASIL 2026 — MVP</code></p>
-      <p>Mobile-first QR credentials for parking and event check-in, with an operator workflow and financial-recording demonstration.</p>
-      <p><a href="https://github.com/4LFR3Dv1/qrdobr-hack-brasil-2026">Repository</a> · <a href="https://github.com/4LFR3Dv1/qrdobr-hack-brasil-2026/blob/main/ARQUITETURA.md">Architecture</a></p>
+      <p><code>DETERMINISTIC AGENT TOOLING · OPEN SOURCE</code></p>
+      <p>A compiler from GitHub repository state to verified actionable work. Separates observed facts, hard dependencies and agent eligibility without an LLM; preserves uncertainty instead of inventing work.</p>
+      <p><a href="https://github.com/SNE-Labs/repo-truth">Source</a> · <a href="https://github.com/SNE-Labs/repo-truth/tree/main/docs/evidence">Evidence</a> · <a href="https://github.com/SNE-Labs/repo-truth/actions">CI</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/4LFR3Dv1/Foundry-Pay">Foundry Pay</a></h3>
-      <p><code>PRE-ALPHA — DEVNET EVIDENCE</code></p>
-      <p>Governed payment infrastructure separating economic authority from network execution.</p>
-      <p><a href="https://github.com/4LFR3Dv1/Foundry-Pay">Repository</a> · <a href="https://github.com/4LFR3Dv1/Foundry-Pay/actions">CI</a></p>
+      <p><code>ECONOMIC AUTHORITY · DEVNET EVIDENCE</code></p>
+      <p>Governed payment infrastructure that separates economic authorization from network execution. Demonstrates exact-message approval, constrained signing, recovery and independent reconciliation on Solana devnet.</p>
+      <p><a href="https://github.com/4LFR3Dv1/Foundry-Pay">Protocol &amp; proof of work</a> · <a href="https://github.com/4LFR3Dv1/Foundry-Pay/actions">CI</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/4LFR3Dv1/Solana-Agent">Solana Agent Runtime</a></h3>
-      <p><code>PRE-ALPHA — DEVNET EVIDENCE</code></p>
-      <p>Governed Solana operations, exact-operation approvals, recovery and independently checkable evidence.</p>
-      <p><a href="https://github.com/4LFR3Dv1/Solana-Agent">Repository</a> · <a href="https://github.com/4LFR3Dv1/Solana-Agent/tree/main/docs">Architecture</a> · <a href="https://github.com/4LFR3Dv1/Solana-Agent/actions">CI</a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/SNE-Labs/SNE-Radar">SNE Radar</a></h3>
-      <p><code>MARKET INTELLIGENCE — SELECTED WORK</code></p>
-      <p>Research and engineering in market analysis, real-time data and technical intelligence.</p>
-      <p><a href="https://github.com/SNE-Labs/SNE-Radar">Repository</a> · <a href="https://github.com/SNE-Labs/SNE-Radar-Standalone">Distribution project</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/4LFR3Dv1/VIRA-">VIRA</a></h3>
-      <p><code>HACKATHON — SELECTED WORK</code></p>
-      <p>Synchronized multiplayer football challenges resolved through authoritative match evidence.</p>
-      <p><a href="https://github.com/4LFR3Dv1/VIRA-">Repository</a> · <a href="https://www.youtube.com/watch?v=LnOd2kWTiGA">Demo</a></p>
+      <p><code>GOVERNED EXECUTION · DEVNET EVIDENCE</code></p>
+      <p>Execution infrastructure for agent-requested blockchain operations. Separates policy, exact-operation approval, constrained execution, durable recovery and independently checkable evidence.</p>
+      <p><a href="https://github.com/4LFR3Dv1/Solana-Agent">Source</a> · <a href="https://github.com/4LFR3Dv1/Solana-Agent/tree/main/docs">Architecture</a> · <a href="https://github.com/4LFR3Dv1/Solana-Agent/actions">CI</a></p>
     </td>
   </tr>
 </table>
+
+### Current engineering — internal systems
+
+My current engineering also includes three complementary lines of work whose source repositories are private. These are areas of active development, not public software releases.
+
+<table>
+  <tr>
+    <td width="33%" valign="top"><h3>Agentic software production</h3><p>Resident engineering agents, isolated execution, coordinated software changes and revision-bound validation.</p></td>
+    <td width="33%" valign="top"><h3>Model inference infrastructure</h3><p>Provider-independent model routing, capacity admission, durable execution and recoverable inference results.</p></td>
+    <td width="33%" valign="top"><h3>Resident intelligence</h3><p>Local agents with voice, desktop and terminal interfaces, persistent context and governed access to tools.</p></td>
+  </tr>
+</table>
+
+<details>
+<summary>Earlier applied systems and prototypes</summary>
+
+- [Creactivity Agent Workflow](https://github.com/4LFR3Dv1/creactivity-agent-workflow) — creative-production reference workflow.
+- [SNE Radar](https://github.com/SNE-Labs/SNE-Radar) — market analysis and technical intelligence.
+- [Foundry Channels](https://github.com/4LFR3Dv1/Foundry-Channels) — persistent stablecoin payment channel product under development.
+- [QRdoBR](https://github.com/4LFR3Dv1/qrdobr-hack-brasil-2026) — mobile-first QR credential MVP.
+- [VIRA](https://github.com/4LFR3Dv1/VIRA-) — multiplayer football challenge prototype.
+
+</details>
 
 ## Product history
 
@@ -232,27 +229,50 @@ Lisa explored AI work beyond a single conversation: persistent context, decision
   </tr>
 </table>
 
-## Technology
+## Technology — working stack
 
-<div align="center">
+The stack follows the work: model architecture and training, native runtimes, intelligent products, durable infrastructure and reproducible execution.
 
-![Rust](https://img.shields.io/badge/Rust-20232A?style=flat-square&logo=rust&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-233829?style=flat-square&logo=nodedotjs&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-20232A?style=flat-square&logo=linux&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+### Neural research & post-training
 
-</div>
+![Python](https://img.shields.io/badge/Python-252936?style=flat-square&logo=python&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-252936?style=flat-square&logo=pytorch&logoColor=white)
+![Transformers](https://img.shields.io/badge/Transformers-252936?style=flat-square)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-252936?style=flat-square&logo=huggingface&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-252936?style=flat-square&logo=nvidia&logoColor=white)
+![Safetensors](https://img.shields.io/badge/Safetensors-252936?style=flat-square)
+![Halo](https://img.shields.io/badge/Halo-252936?style=flat-square)
 
-**Research:** sparse neural architectures, function-preserving expert growth, reasoning-time evaluation and post-training<br>
-**Systems:** Rust, TypeScript, Python, Linux, Node.js and local runtimes<br>
-**Product:** React, Vite, Tailwind CSS, real-time and responsive interfaces<br>
-**Data:** PostgreSQL, SQLite, Redis, durable state and event-driven systems<br>
-**Delivery:** Docker, GitHub Actions, Playwright, Vitest, pytest and deterministic test harnesses
+Sparse MoE architectures, expert routing, function-preserving growth, SFT, LoRA, GRPO, controlled benchmarks and checkpoint reproducibility.
+
+### Systems & agent runtimes
+
+![Rust](https://img.shields.io/badge/Rust-252936?style=flat-square&logo=rust&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-252936?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-252936?style=flat-square&logo=nodedotjs&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-252936?style=flat-square&logo=linux&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-252936?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-252936?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-252936?style=flat-square&logo=sqlite&logoColor=white)
+
+Native and local runtimes, typed protocols, model orchestration, agent tools, durable journals, explicit authority and recovery.
+
+### Product & computational interfaces
+
+![React](https://img.shields.io/badge/React-252936?style=flat-square&logo=react&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-252936?style=flat-square&logo=vite&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-252936?style=flat-square&logo=threedotjs&logoColor=white)
+
+Interactive AI workspaces, real-time interfaces, terminal applications and computational visualization.
+
+### Infrastructure & verification
+
+![Docker](https://img.shields.io/badge/Docker-252936?style=flat-square&logo=docker&logoColor=white)
+![Railway](https://img.shields.io/badge/Railway-252936?style=flat-square&logo=railway&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-252936?style=flat-square&logo=githubactions&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-252936?style=flat-square&logo=playwright&logoColor=white)
+
+Deployment, sandboxed execution, continuous integration, deterministic qualification and evidence-backed releases.
 
 ## Contact
 
