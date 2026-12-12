@@ -101,6 +101,20 @@ A product and engineering initiative focused on bringing AI, tools, artifacts an
 
 </div>
 
+### Creact Code — live product demonstration
+
+<div align="center">
+
+<a href="https://www.creact.app/code">
+  <img src="https://www.creact.app/demos/creact-code/frete-beta1.webp" alt="Creact Code terminal demonstration: edit a Python shipping rule and review the diff with F3" width="75%">
+</a>
+
+**From a natural-language request to a reviewable code change.**
+
+[Watch the demo (42 seconds)](https://www.creact.app/code) · [Open MP4](https://www.creact.app/demos/creact-code/frete-beta1.mp4) · [Download for Windows](https://github.com/SNE-Labs/creact-code-releases/releases)
+
+</div>
+
 ## What I am building
 
 <table>
@@ -149,7 +163,7 @@ The public systems below illustrate different layers of computational engineerin
       <h3><a href="https://github.com/SNE-Labs/creact-code-releases">Creact Code</a></h3>
       <p><code>AGENTIC DEVELOPMENT · PUBLIC BETA</code></p>
       <p>A coding environment in the terminal that edits project files, presents diffs for human review and connects local work to Creact's web experience.</p>
-      <p><a href="https://github.com/SNE-Labs/creact-code-releases/releases">Windows releases</a> · <a href="https://www.creact.app/">Creact</a></p>
+      <p><a href="https://www.creact.app/code">Watch demo (42s)</a> · <a href="https://www.creact.app/demos/creact-code/frete-beta1.mp4">MP4</a> · <a href="https://github.com/SNE-Labs/creact-code-releases/releases">Windows releases</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/SNE-Labs/repo-truth">repo-truth</a></h3>
